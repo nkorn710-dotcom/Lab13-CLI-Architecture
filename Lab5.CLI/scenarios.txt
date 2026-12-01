@@ -1,0 +1,29 @@
+=== СЦЕНАРІЙ 1: Робота з текстом та збереження документа ===
+Запуск: dotnet run --project Lab5.CLI -- --text
+
+1. print --id
+2. add container heading
+   -> Heading title: Chapter 1
+   -> Rank: 1
+3. cd "Chapter 1"
+4. pwd
+5. add leaf paragraph
+   -> Paragraph name: p1
+   -> Text content: Structured text with persistence support.
+6. save my_doc.json
+7. up
+8. rm "Chapter 1" -> y
+9. load my_doc.json
+10. print --whole --id
+11. exit
+
+=== СЦЕНАРІЙ 2: Взаємодія персонажів та збереження стану гри ===
+Запуск: dotnet run --project Lab5.CLI -- --chars
+
+1. ls char
+2. act ability Arthur Orc --id 1
+3. save game_save.json
+4. act attack Orc Arthur
+5. load game_save.json
+6. ls char --id 1
+7. exit
