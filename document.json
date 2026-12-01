@@ -1,0 +1,19 @@
+{
+  "Id": 1,
+  "NodeType": "Root",
+  "Name": "MainDocument",
+  "Content": null,
+  "Url": null,
+  "Rank": 0,
+  "Children": [
+    {
+      "Id": 2,
+      "NodeType": "Paragraph",
+      "Name": "intro",
+      "Content": "Welcome to Lab5 structured text.",
+      "Url": null,
+      "Rank": 0,
+      "Children": []
+    }
+  ]
+}
